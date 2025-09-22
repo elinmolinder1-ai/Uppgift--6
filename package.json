@@ -1,0 +1,18 @@
+{
+  "name": "uppgift--6",
+  "version": "1.0.0",
+  "description": "unit-testing with jest",
+  "main": "main.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "testing",
+    "jest"
+  ],
+  "author": "Elin Molinder",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.1.3"
+  }
+}
