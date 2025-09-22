@@ -1,0 +1,11 @@
+.title{
+  background-color: #ffb6c1;
+  font-size: 30px;
+  padding: 10px;
+}
+
+#saveInput {
+  text-transform: uppercase;
+  color:red;
+  font-size: larger;
+}
